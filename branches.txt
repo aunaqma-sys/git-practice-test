@@ -1,0 +1,2 @@
+A Git branch provides an isolated place for development.
+Branches allow developers to work without directly changing the main branch.
