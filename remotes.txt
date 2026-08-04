@@ -1,0 +1,4 @@
+A remote connects a local repository to another Git repository.
+The origin remote normally points to the main GitHub repository.
+Git push uploads commits.
+Git pull downloads and integrates changes.
