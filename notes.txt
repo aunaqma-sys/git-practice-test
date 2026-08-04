@@ -1,2 +1,2 @@
-Git is a distributed version control system.
+Git is a distributed version control system used to track changes in files.
 The staging area prepares changes for the next commit.
